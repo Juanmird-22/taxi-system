@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find c:/Users/juan_/taxi-system -type f | head -50 2>/dev/null || ls c:/Users/juan_/taxi-system)",
+      "Read(//c/Users/juan_/taxi-system/**)"
+    ]
+  }
+}
